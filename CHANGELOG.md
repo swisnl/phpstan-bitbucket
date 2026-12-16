@@ -6,6 +6,10 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
 
 ## [Unreleased]
 
+- Nothing.
+
+## [1.0.0] - 2026-12-16
+
 ### Changed
 
 - Require swisnl/bitbucket-reports 1.0 (dropped support for 0.1).
